@@ -2,7 +2,7 @@
  {
     "repository": "arshadjamil709/vendor-xiaomi-surya",
     "target_path": "vendor/xiaomi/surya",
-    "branch": "16.0",
+    "branch": "17",
     "remote": "gitlab"
   },
   {
