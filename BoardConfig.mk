@@ -60,7 +60,7 @@ DEVICE_MATRIX_FILE := hardware/qcom-caf/common/compatibility_matrix.xml
 
 # Kernel
 TARGET_KERNEL_SOURCE := kernel/xiaomi/surya
-TARGET_KERNEL_CONFIG := vendor/sdmsteppe-perf_defconfig vendor/surya.config
+TARGET_KERNEL_CONFIG := surya_defconfig
 TARGET_KERNEL_NO_GCC := true
 TARGET_KERNEL_CLANG_COMPILE := true
 
