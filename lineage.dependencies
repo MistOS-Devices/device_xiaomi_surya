@@ -18,7 +18,7 @@
     "remote": "github"
   },
   {
-    "repository": "arshad-jamil33/msm-4.14",
+    "repository": "arshad-jamil33/kernel_xiaomi_surya-new",
     "target_path": "kernel/xiaomi/surya",
     "branch": "17",
     "remote": "github"
